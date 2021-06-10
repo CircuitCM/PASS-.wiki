@@ -4,3 +4,4 @@
   2. Faster/more efficient by design.
   3. Supports asynchronous coding, tasks are completed simultaneously.  Heavy or long running workloads can keep working while smaller client requests can still make it through the system.
 * Backend goals by next week: Develop website framework that scales to large workloads easily, and makes adding new features simple. 
+### 6/9/2021
